@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mahmood-alwasee.pages.dev/sitemap.xml
